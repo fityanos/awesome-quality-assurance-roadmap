@@ -43,6 +43,8 @@ Attached PDF can be found here [test_plan_sample.pdf](https://github.com/anas-qa
 
 - 200~OK is not always okay; Do not rely only on server status while testing, getting 200 status for an unauthorized API call is risking your software security.
 
+- Review unfamiliar testing terms in the [free QA-ace ISTQB glossary](https://qa-ace.com/en/glossary) before attempting a practice exam.
+
 ## Contributing
 
 See the [contributing.md](https://github.com/fityanos/awesome-quality-assurance-road-map/blob/master/contributing.md) for details on how to contribute.
